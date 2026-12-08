@@ -2,7 +2,6 @@
 All configurations for pyslider
 """
 
-
 from pytconf import Config, ParamCreator
 
 
@@ -10,6 +9,7 @@ class ConfigOutput(Config):
     """
     Parameters to control output
     """
+
     terse = ParamCreator.create_bool(
         help_string="be terse?",
         default=False,
